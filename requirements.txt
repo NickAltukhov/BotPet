@@ -1,0 +1,10 @@
+numpy
+pandas
+requests
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+pyTelegramBotAPI
+python-dotenv
